@@ -1,0 +1,215 @@
+html {
+  font-size: 62.5%;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.container {
+  background-color: #f2f4f7;
+  height: 60.6rem;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  & .facebook-img {
+    height: 8rem;
+    width: 24rem;
+    margin-top: 3.2rem;
+  }
+}
+.content {
+  width: max(61.2rem);
+  height: 3.6rem;
+  border: 0.1px solid #3578e5;
+  display: flex;
+  border-radius: 4px;
+  align-items: center;
+}
+
+.icon {
+  height: 3.4rem;
+  width: 3.6rem;
+  background-color: #3578e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 4px;
+  margin-left: 0px;
+}
+
+.icon svg {
+  width: 2.4rem;
+  height: 2.4rem;
+}
+
+.content-log {
+  font-weight: 600;
+  font-size: 1.4rem;
+  line-height: 1.8rem;
+  color: rgb(28, 30, 33);
+  padding-left: 8px;
+}
+.credentials-container {
+  width: 39.8rem;
+  height: 36.1rem;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border-radius: 6px;
+  margin: 1.3rem auto 8rem;
+  background-color: rgb(255, 255, 255);
+}
+.cred-heading {
+  height: 6.2rem;
+  color: rgb(28, 30, 33);
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 400;
+  text-align: center;
+  padding-top: 2.4rem;
+}
+.cred-log {
+  width: 36.4rem;
+  height: 3.8rem;
+  text-align: center;
+  margin: 4px auto 12px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  color: rgb(28, 30, 33);
+  background-color: #fff9d7;
+  border: 0.1px solid #f0e07c;
+  padding-top: 10px;
+}
+.login-data {
+  height: 18.4rem;
+  & .data {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  & .credentials-container {
+    height: 5.2rem;
+    width: 36.4rem;
+    margin: 0 auto;
+    border: none;
+    box-shadow: none;
+    border: 0.1px solid rgba(0, 0, 0, 0.1);
+    & #pass {
+      height: 2.2rem;
+      width: 30rem;
+      margin-left: 17px;
+      margin-top: 15px;
+      border: none;
+    }
+  }
+}
+
+#credentials-login {
+  font-size: 20px;
+  line-height: 48px;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+  height: 5rem;
+  width: 36.4rem;
+  border-radius: 6px;
+  margin: auto auto;
+  background-color: #166fe5;
+  border: none;
+}
+.data :is(input:nth-of-type(1), input:nth-of-type(2))::placeholder {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 16px;
+  color: rgba(29, 33, 41, 0.4);
+}
+.data #c1::placeholder {
+  padding-left: 16px;
+}
+.data input:nth-of-type(1)::placeholder {
+  padding-left: 0px;
+}
+.forgot-signup {
+  width: 39.6rem;
+  height: 4.9rem;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding-top: 12px;
+  & .fafa {
+    text-decoration: none;
+    color: #166fe5;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 19px;
+  }
+}
+.footer-container {
+  height: 15.7rem;
+  width: 100vw;
+  margin-top: 5rem;
+}
+.footer-lang {
+  margin: 20px auto 9px;
+  height: 2.8rem;
+  width: 98rem;
+  margin-bottom : 4px ;
+  & ul {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding-left : 5.2rem ;
+  }
+}
+
+.footer-lang ul li {
+  list-style-type: none;
+}
+.footer-lang ul li a {
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  color: rgb(115, 115, 115);
+}
+.footer-lang ul li a:hover {
+  border-bottom: 0.1px solid rgba(255, 255, 255, 0.2);
+}
+.footer-links{
+  width : 98rem ;
+  margin : 0 auto ;
+}
+.footer-links ul .link1{
+    height : 5.8rem ;
+    width : 98rem ;
+    display : flex ;
+    flex-wrap : wrap ;
+    column-gap : 14px ;
+    row-gap: 0px ;
+    margin : 1.4rem auto 0 ;
+    padding-left : 5rem ;
+    padding-right
+    margin-top : 6px ;
+}
+.footer-links ul li {
+  list-style-type: none;
+  width : auto ;
+  height : 2rem ;
+
+}
+.footer-links ul li a {
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 19px;
+  color : rgb(138,141,145) ;
+  text-align : center ;
+}
+.footer-container .line{
+  width : 88rem ;
+  height : 1px ;
+  margin : 2px auto ;
+  border : 0.5px solid rgba(0,0,0,0.4) ;
+}

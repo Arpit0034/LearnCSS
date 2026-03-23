@@ -1,0 +1,462 @@
+/* ==========================================================================
+   Base Configuration
+   ========================================================================== */
+
+html {
+  font-size: 62.5%;
+}
+
+/* ==========================================================================
+   CSS Variables (Custom Properties)
+   ========================================================================== */
+
+:root {
+  /* Brand Colors */
+  --color-facebook: #0095f6;
+  --color-instagram: #0095f6;
+  --color-login-link: rgb(0, 149, 246);
+  
+  /* Text Colors */
+  --color-text-primary: rgba(245, 245, 245, 0.8);
+  --color-text-secondary: rgba(255, 255, 255, 0.8);
+  --color-text-muted: rgba(255, 255, 255, 0.7);
+  --color-text-light: rgba(255, 255, 255, 0.6);
+  --color-text-lighter: rgba(255, 255, 255, 0.95);
+  --color-text-white: #ffffff;
+  --color-text-gray: rgb(168, 168, 168);
+  --color-text-link: rgb(112, 141, 255);
+  --color-text-bright: rgb(245, 245, 245);
+  
+  /* Background Colors */
+  --bg-primary: #000000;
+  --bg-secondary: black;
+  
+  /* Border Colors */
+  --border-primary: rgba(255, 255, 255, 0.4);
+  --border-secondary: rgba(255, 255, 255, 0.3);
+  --border-light: rgba(255, 255, 255, 0.2);
+  
+  /* Spacing */
+  --space-xs: 0.4rem;
+  --space-sm: 0.6rem;
+  --space-md: 0.8rem;
+  --space-lg: 1.5rem;
+  --space-xl: 1.8rem;
+  --space-xxl: 2rem;
+  --space-xxxl: 3rem;
+  --space-xxxxl: 4rem;
+  
+  /* Container Dimensions */
+  --container-width: 35rem;
+  --container-height: 60.1rem;
+  --form-width: 26.8rem;
+  --input-height: 3.6rem;
+  --button-height: 3.2rem;
+  --social-button-height: 3.4rem;
+  --divider-height: 1.5rem;
+  --terms-height: 8rem;
+  --login-section-height: 7.6rem;
+  --signup-section-height: 6.3rem;
+  --app-section-height: 9.5rem;
+  --footer-height: 10.6rem;
+  --footer-links-height: 4.6rem;
+  --app-image-width: 13.4rem;
+  --app-image-height: 4.4rem;
+  
+  /* Border Radius */
+  --radius-sm: 0.3rem;
+  --radius-md: 0.8rem;
+  
+  /* Font Sizes */
+  --font-xs: 1.2rem;
+  --font-sm: 1.4rem;
+  --font-md: 1.6rem;
+  --font-lg: 3.2rem;
+  
+  /* Font Weights */
+  --weight-light: 100;
+  --weight-normal: 400;
+  --weight-semibold: 600;
+  
+  /* Line Heights */
+  --line-height-sm: 1.6rem;
+  --line-height-md: 1.8rem;
+  --line-height-lg: 2rem;
+  
+  /* Letter Spacing */
+  --letter-spacing-none: 0;
+  --letter-spacing-xs: 0.1px;
+  --letter-spacing-sm: 0.2px;
+  --letter-spacing-md: 0.6px;
+  
+  /* Word Spacing */
+  --word-spacing-xs: 0.1px;
+  --word-spacing-sm: 0.4px;
+  --word-spacing-md: 0.6px;
+  --word-spacing-lg: 0.8px;
+  
+  /* Margins */
+  --margin-form-side: 4.1rem;
+  --margin-input-side: 4.1rem;
+  --margin-button-side: 3.9rem;
+  --margin-app-left: 4.8rem;
+}
+
+/* ==========================================================================
+   Base Styles
+   ========================================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: var(--bg-primary);
+}
+
+/* ==========================================================================
+   Main Container
+   ========================================================================== */
+
+.container {
+  width: 100vw;
+  display: block;
+  font-size: var(--font-sm);
+  font-weight: var(--weight-normal);
+  letter-spacing: var(--letter-spacing-xs);
+  word-spacing: var(--word-spacing-md);
+  scale: 1;
+}
+
+/* ==========================================================================
+   Signup Form Container
+   ========================================================================== */
+
+.login-credentials {
+  width: var(--container-width);
+  height: var(--container-height);
+  margin: var(--space-md) auto 0;
+  display: flex;
+  flex-direction: column;
+  border: 0.1px solid var(--border-light);
+  background-color: var(--bg-primary);
+}
+
+/* ==========================================================================
+   Form Heading Section
+   ========================================================================== */
+
+.instagram-icon{
+  margin: 4.7rem 8.8rem 1.2rem ;
+}
+
+/* ==========================================================================
+   Form Description
+   ========================================================================== */
+
+.log-para {
+  color: var(--color-text-light);
+  font-size: var(--font-md);
+  font-weight: var(--weight-semibold);
+  line-height: var(--line-height-lg);
+  text-align: center;
+}
+
+/* ==========================================================================
+   Social Login Section
+   ========================================================================== */
+
+.log-facebook a {
+  width: var(--form-width);
+  height: var(--social-button-height);
+  margin: var(--space-xl) auto 0;
+  padding: var(--space-xs) 0;
+  background-color: var(--color-facebook);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+}
+
+.log-facebook a p {
+  color: var(--color-text-white);
+  font-size: var(--font-sm);
+  font-weight: var(--weight-semibold);
+  line-height: var(--line-height-md);
+  padding-top: var(--space-xs);
+}
+
+.ff{
+    margin: 5px 2px;
+    background-color:white ;
+    color:var(--color-facebook) ;
+    text-align: center ;
+    font-weight:800;
+    height: 16px;
+    width: 16px;
+    border-radius: 1.2px ;
+    line-height: 2rem ;
+}
+
+/* ==========================================================================
+   Divider Section
+   ========================================================================== */
+
+.line-break {
+  width: var(--form-width);
+  height: var(--divider-height);
+  margin: var(--space-xl) var(--space-xxxxl);
+  margin-top: var(--space-xxl);
+  display: flex;
+  align-items: center;
+}
+
+.line-break .line {
+  width: 10.7rem;
+  height: 0;
+  border: 0.05px solid var(--border-secondary);
+}
+
+.line-break .or {
+  margin: 0 var(--space-xxl);
+  color: var(--color-text-secondary);
+  font-size: var(--font-xs);
+}
+
+/* ==========================================================================
+   Form Input Section
+   ========================================================================== */
+
+.log-cred .credentials-container {
+  width: var(--form-width);
+  height: var(--input-height);
+  margin: 0 var(--margin-input-side) var(--space-sm);
+  padding: var(--space-xs) var(--space-sm);
+  background-color: var(--bg-secondary);
+  border: 0.1px solid var(--border-primary);
+  border-radius: var(--radius-sm);
+}
+
+.log-cred input::placeholder {
+  color: var(--color-text-muted);
+  font-size: var(--font-sm);
+  font-weight: var(--weight-light);
+  line-height: var(--line-height-sm);
+  letter-spacing: var(--letter-spacing-sm);
+  word-spacing: var(--word-spacing-sm);
+}
+
+/* ==========================================================================
+   Terms and Conditions Section
+   ========================================================================== */
+
+.para-terms {
+  width: calc(100% - var(--space-xxxxl) * 2);
+  height: var(--terms-height);
+  margin: var(--space-lg) var(--space-xxxxl);
+  padding: 0;
+  color: var(--color-text-gray);
+  font-size: var(--font-xs);
+  line-height: var(--line-height-sm);
+  text-align: center;
+  letter-spacing: var(--letter-spacing-none);
+  word-spacing: var(--word-spacing-xs);
+}
+
+.para-terms a {
+  color: var(--color-text-link);
+  text-decoration: none;
+}
+
+.para-terms p:nth-child(2) {
+  margin-bottom: var(--space-xl);
+}
+
+/* ==========================================================================
+   Signup Button
+   ========================================================================== */
+
+#credentials-login {
+  width: var(--form-width);
+  height: var(--button-height);
+  margin: var(--space-md) var(--margin-button-side) var(--space-lg);
+  background-color: var(--color-facebook);
+  color: var(--color-text-bright);
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: var(--font-sm);
+  font-weight: var(--weight-semibold);
+  line-height: var(--line-height-md);
+}
+
+/* ==========================================================================
+   Login Section
+   ========================================================================== */
+
+.login {
+  width: var(--container-width);
+  height: var(--login-section-height);
+  margin: var(--space-md) auto 1.4rem;
+  border: 0.1px solid var(--border-light);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-content {
+  color: var(--color-text-bright);
+  font-size: var(--font-sm);
+  line-height: var(--line-height-md);
+  text-align: center;
+}
+
+.login-content a {
+  color: var(--color-login-link);
+  font-weight: var(--weight-semibold);
+  line-height: var(--line-height-md);
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   Sign Up Section
+   ========================================================================== */
+
+.sign-up-container {
+  width: var(--container-width);
+  height: var(--signup-section-height);
+  margin: var(--space-xxl) auto 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-md);
+  border: 0.1px solid var(--border-primary);
+  border-radius: var(--radius-sm);
+}
+
+.sign-up-container p {
+  color: var(--color-text-lighter);
+  font-size: var(--font-sm);
+}
+
+.sign-up-container a {
+  color: var(--color-facebook);
+  font-size: var(--font-sm);
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   App Download Section
+   ========================================================================== */
+
+.get-the-app {
+  width: var(--container-width);
+  height: var(--app-section-height);
+  margin: var(--space-md) auto 3.8rem;
+}
+
+.get-the-app p {
+  color: var(--color-text-lighter);
+  font-size: var(--font-sm);
+  font-weight: var(--weight-normal);
+  text-align: center;
+  letter-spacing: var(--letter-spacing-md);
+  word-spacing: var(--word-spacing-lg);
+  margin-bottom: var(--space-xxl);
+}
+
+.get-the-app-image-container {
+  display: flex;
+  gap: var(--space-sm);
+  margin-top: 0;
+  margin-left: var(--margin-app-left);
+}
+
+.get-the-app-image {
+  width: var(--app-image-width);
+  height: var(--app-image-height);
+}
+
+/* ==========================================================================
+   Footer Section
+   ========================================================================== */
+
+.container-footer {
+  height: 10.6rem;
+  width: 100vw;
+  margin-bottom: 2.4rem ;
+  & .footer-links {
+    height: 4.6rem;
+    width: 100vw;
+    & ul :is(.link1, .link2) {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 8px;
+      li a {
+        text-decoration: none;
+        font-size: 1.4rem;
+        font-weight: 200;
+        color: rgba(255, 255, 255, 0.6);
+        display: inline-block;
+        line-height: 1;
+      }
+      li a:hover {
+        border-bottom: 0.1px solid rgba(255, 255, 255, 0.6);
+      }
+    }
+  }
+  & .language-copyright-container {
+    width: 100vw;
+    height: 1.4rem;
+  }
+}
+
+.container-footer .language-copyright-container {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  & .lang {
+    height: 2rem;
+    background-color: black;
+    border: 0px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+  & p {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1.4rem;
+    font-weight: 400;
+  }
+}
+
+/* ==========================================================================
+   Responsive Design
+   ========================================================================== */
+
+/* ==========================================================================
+   Theme Support Ready (Light Mode Variables)
+   ========================================================================== */
+
+/*
+[data-theme="light"] {
+  --color-text-primary: #262626;
+  --color-text-secondary: #8e8e8e;
+  --color-text-muted: #8e8e8e;
+  --color-text-light: #737373;
+  --color-text-lighter: #262626;
+  --color-text-white: #000000;
+  --color-text-gray: #737373;
+  --color-text-link: #0095f6;
+  --color-text-bright: #ffffff;
+  --color-login-link: #0095f6;
+  --bg-primary: #fafafa;
+  --bg-secondary: #ffffff;
+  --border-primary: #dbdbdb;
+  --border-secondary: #efefef;
+  --border-light: #dbdbdb;
+}
+*/

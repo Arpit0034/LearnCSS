@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="signUp.css" />
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <div class="login-credentials">
+          <i
+            data-visualcompletion="css-img"
+            aria-label="Instagram"
+            class="instagram-icon"
+            role="img"
+            style="
+              background-image: url('https://static.cdninstagram.com/rsrc.php/v4/yB/r/E7m8ZCMOFDS.png');
+              background-position: 0px 0px;
+              background-size: auto;
+              width: 175px;
+              height: 51px;
+              background-repeat: no-repeat;
+              display: inline-block;
+            "
+          ></i>
+          <div class="log-para">
+            <p>Sign up to see photos and videos</p>
+            <p>from your friends</p>
+          </div>
+          <div class="log-facebook">
+            <a href="#">
+              <span class="ff">f</span>
+              <p>Log in with Facebook</p>
+            </a>
+          </div>
+          <div class="line-break">
+            <div class="line"></div>
+            <div class="or"><p>OR</p></div>
+            <div class="line"></div>
+          </div>
+          <div class="log-cred">
+            <form action="#" method="post">
+              <input
+                type="text"
+                name="email"
+                placeholder="Mobile Number or Email"
+                class="credentials-container"
+                pattern="^([a-zA-Z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}|\d{10})$"
+                required
+              />
+              <input
+                type="password"
+                name="password"
+                placeholder="Password"
+                class="credentials-container"
+                required
+              />
+              <input
+                type="text"
+                name="fullname"
+                placeholder="Full Name"
+                class="credentials-container"
+                required
+              />
+              <input
+                type="text"
+                name="username"
+                placeholder="Username"
+                class="credentials-container"
+                required
+              />
+              <div class="para-terms">
+                <p>People who use our service may have uploaded</p>
+                <p>your contact information to Instagram. <a href="#">Learn More</a>
+                </p>
+                <p>By signing up, you agree to our <a href="#">Terms</a> , <a href="#">Privacy</a></p>
+                <p><a href="#">Policy</a> and <a href="#">Cookies Policy</a> .</p>
+              </div>
+              <input type="submit" value="Sign up" id="credentials-login" />
+            </form>
+          </div>
+        </div>
+        <div class="login">
+          <div class="login-content">
+            <p>Have an account?</p>
+            <a href="loginPage.html">Log in</a>
+          </div>
+        </div>
+        <div class="get-the-app">
+          <p>Get the app.</p>
+          <div class="get-the-app-image-container">
+            <div id="apple-store">
+              <a href="#">
+                <img
+                  class="get-the-app-image"
+                  src="https://assets.codepen.io/6060109/IG-app-store-button.png"
+                  alt="Download on the App Store"
+                />
+              </a>
+            </div>
+            <div id="play-store">
+              <a href="#">
+                <img
+                  class="get-the-app-image"
+                  src="https://assets.codepen.io/6060109/IG-Google-Play-Button.png"
+                  alt="Get it on Google Play"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="container-footer">
+        <div class="footer-links">
+          <ul>
+            <div class="link1">
+              <li><a href="#">Meta</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Jobs</a></li>
+              <li><a href="#">Help</a></li>
+              <li><a href="#">API</a></li>
+              <li><a href="#">Privacy</a></li>
+              <li><a href="#">Terms</a></li>
+              <li><a href="#">Top Accounts</a></li>
+              <li><a href="#">Locations</a></li>
+              <li><a href="#">Instagram Lite</a></li>
+              <li><a href="#">Threads</a></li>
+            </div>
+            <div class="link2">
+              <li><a href="#">Contact Uploading & Non-Users</a></li>
+              <li><a href="#">Meta Verified</a></li>
+            </div>
+          </ul>
+        </div>
+
+        <div class="language-copyright-container">
+          <select name="language" class="lang">
+            <option value="en" selected>English</option>
+            <option value="hi">हिन्दी</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="zh">中文</option>
+            <option value="ja">日本語</option>
+            <option value="ru">Русский</option>
+            <option value="pt">Português</option>
+          </select>
+          <p>© 2024 Instagram from Meta</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
